@@ -1,11 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My First Web Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analog Cassettes — Raw. Loud. Analog.</title>
+<meta name="description" content="Analog Cassettes is a five-piece band from Kolkata blending modern rock with electronic textures and old-school soul. New release, tour dates, and streaming links.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Analog Cassettes">
+<meta property="og:description" content="Raw. Loud. Analog. A five-piece band from Kolkata blending modern rock with electronic textures.">
+<meta property="og:image" content="assets/hero-band.jpg">
+<meta property="og:type" content="website">
+
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Hello, World!</h1>
-    <p>Welcome to my first website.</p>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="assets/logo.jpg" alt="Analog Cassettes logo">
+      <span>Analog Cassettes</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#release">New Release</a></li>
+      <li><a href="#live">Live</a></li>
+      <li><a href="#lineup">Lineup</a></li>
+      <li><a href="#connect" class="nav-cta">Connect</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-media"></div>
+  <div class="hero-inner wrap">
+    <p class="eyebrow">Five‑piece · Kolkata, India</p>
+    <h1>Analog<br><em>Cassettes</em></h1>
+    <p class="hero-sub">Modern rock, electronic textures, and old‑school soul. Every song is a story. Every performance is a conversation.</p>
+    <div class="hero-actions">
+      <a href="#release" class="btn btn-solid">Hear the new release</a>
+      <a href="#about" class="btn btn-outline">Our story</a>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="line"></div>
+  </div>
+</header>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Raw</span><span>Loud</span><span>Analog</span><span>Kolkata</span>
+    <span>Raw</span><span>Loud</span><span>Analog</span><span>Kolkata</span>
+    <span>Raw</span><span>Loud</span><span>Analog</span><span>Kolkata</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="about section-pad" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="kicker">The band</p>
+        <p class="about-quote">
+          <span>“Every song is a story.</span>
+          <span>Every performance is a conversation.”</span>
+        </p>
+      </div>
+      <div class="about-body reveal">
+        <p>Analog Cassettes is a five‑piece band from Kolkata blending modern rock with electronic textures and an old‑school soul. Drawing inspiration from alternative rock, pop rock, EDM, and cinematic soundscapes, the band crafts songs that balance raw emotion with powerful energy.</p>
+        <p>Formed by a group of musicians from different musical backgrounds, Analog Cassettes combines soaring vocals, expressive guitars, driving basslines, dynamic drums, and turntable elements to create a sound that feels both nostalgic and contemporary.</p>
+        <ul class="about-tags">
+          <li>Alt Rock</li>
+          <li>Pop Rock</li>
+          <li>EDM</li>
+          <li>Cinematic</li>
+          <li>Analog Soul</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEW RELEASE ================= -->
+<section class="release section-pad" id="release">
+  <div class="wrap">
+    <div class="release-grid">
+      <div class="cassette-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="14" y="30" width="272" height="240" rx="14" stroke="#ece5d6" stroke-width="4"/>
+          <rect x="34" y="52" width="232" height="120" rx="6" stroke="#ece5d6" stroke-width="3" opacity=".5"/>
+          <circle class="reel-l" cx="104" cy="112" r="34" stroke="#ece5d6" stroke-width="3"/>
+          <circle class="reel-l" cx="104" cy="112" r="8" fill="#ece5d6"/>
+          <path class="reel-l" d="M104 92v-10M104 132v10M84 112h-10M124 112h10M90 98l-7-7M118 126l7 7M118 98l7-7M90 126l-7 7" stroke="#ece5d6" stroke-width="2"/>
+          <circle class="reel-r" cx="196" cy="112" r="34" stroke="#ece5d6" stroke-width="3"/>
+          <circle class="reel-r" cx="196" cy="112" r="8" fill="#ece5d6"/>
+          <path class="reel-r" d="M196 92v-10M196 132v10M176 112h-10M216 112h10M182 98l-7-7M210 126l7 7M210 98l7-7M182 126l-7 7" stroke="#ece5d6" stroke-width="2"/>
+          <rect x="70" y="190" width="160" height="34" rx="4" stroke="#ece5d6" stroke-width="3"/>
+          <circle cx="98" cy="207" r="5" fill="#ece5d6"/>
+          <circle cx="202" cy="207" r="5" fill="#ece5d6"/>
+          <line x1="115" y1="207" x2="185" y2="207" stroke="#ece5d6" stroke-width="2" stroke-dasharray="3 4"/>
+        </svg>
+      </div>
+
+      <div class="reveal">
+        <p class="kicker">New release</p>
+        <h2 class="release-title">Qadar</h2>
+        <p class="release-meta">Out now · Stream everywhere</p>
+        <p class="release-desc">The tape is rolling. Press play on our latest single and hear where rock grit meets electronic pulse.</p>
+
+        <div class="platform-list">
+          <a class="platform-link" href="https://open.spotify.com/track/1b9oyPpQDadhLAf4EEMzvk?si=V_ypU5f9QNaOo4JMve-vHA" target="_blank" rel="noopener">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.59 14.4a.62.62 0 0 1-.86.21c-2.36-1.44-5.33-1.77-8.83-.97a.62.62 0 1 1-.28-1.21c3.83-.88 7.12-.5 9.76 1.11.3.18.4.57.21.86zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.7-1.66-6.82-2.14-10.02-1.17a.78.78 0 1 1-.45-1.49c3.65-1.1 8.19-.57 11.28 1.32.37.23.49.72.26 1.08zm.11-2.83c-3.24-1.92-8.6-2.1-11.7-1.16a.93.93 0 1 1-.54-1.78c3.56-1.08 9.48-.87 13.22 1.35a.93.93 0 1 1-.98 1.59z"/></svg>
+            </span>
+            <span class="name">Spotify</span>
+            <span class="go">Play →</span>
+          </a>
+          <a class="platform-link" href="https://music.youtube.com/watch?v=Hkmj0SaYR9s&si=FlNVcrk8RUm5hPMD" target="_blank" rel="noopener">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 16.2A6.2 6.2 0 1 1 18.2 12 6.2 6.2 0 0 1 12 18.2zm0-11.4A5.2 5.2 0 1 0 17.2 12 5.2 5.2 0 0 0 12 6.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+            </span>
+            <span class="name">YouTube Music</span>
+            <span class="go">Play →</span>
+          </a>
+          <a class="platform-link" href="https://music.apple.com/in/album/qadar/6776448655?i=6776448779" target="_blank" rel="noopener">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2c.1 1.15-.34 2.28-1.02 3.1-.7.85-1.85 1.5-2.96 1.42-.14-1.1.4-2.28 1.05-3.02C14.28 2.6 15.5 2.02 16.5 2zM20.6 17.3c-.3.7-.66 1.36-1.1 1.98-.6.85-1.1 1.44-1.98 1.46-.85.02-1.13-.55-2.1-.55-.98 0-1.28.53-2.1.57-.85.03-1.5-.92-2.1-1.76-1.14-1.6-2.02-4.55-.85-6.53.58-.98 1.62-1.6 2.75-1.62.83-.02 1.6.56 2.1.56.5 0 1.45-.7 2.44-.6.42.02 1.6.17 2.35 1.27-.06.04-1.4.82-1.38 2.44.02 1.94 1.7 2.58 1.72 2.6-.02.06-.27.94-.75 1.98z"/></svg>
+            </span>
+            <span class="name">Apple Music</span>
+            <span class="go">Play →</span>
+          </a>
+          <a class="platform-link" href="https://music.amazon.in/albums/B0H3ZBYH96?marketplaceId=A3K6Y4MI8GDYMT&musicTerritory=IN&ref=dm_sh_0MULgvQd7VMmLTPt3GylbS7Ir&trackAsin=B0H3Z3Z3SV" target="_blank" rel="noopener">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm5.2 14.9c-2.9 2.15-7.1 3.3-10.7 1.5-.15-.08-.03-.28.13-.2 3.9 1.65 8.05.72 10.4-1.35.15-.13.35.03.17.05zm.83-1.2c-.18-.23-1.2-.11-1.66-.05-.14.02-.16-.1-.03-.2.8-.56 2.13-.4 2.28-.2.15.2-.04 1.55-.8 2.2-.12.1-.23.05-.18-.08.17-.42.55-1.34.4-1.67zM12 5.2a6.8 6.8 0 1 0 0 13.6 6.8 6.8 0 0 0 0-13.6zm0 11.2a4.4 4.4 0 1 1 0-8.8 4.4 4.4 0 0 1 0 8.8z"/></svg>
+            </span>
+            <span class="name">Amazon Music</span>
+            <span class="go">Play →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIVE / CANDID ================= -->
+<section class="gallery section-pad" id="live">
+  <div class="wrap">
+    <div class="gallery-grid">
+      <div class="reveal">
+        <div class="gallery-frame">
+          <img src="assets/band-candid.jpg" alt="Analog Cassettes standing together on a Kolkata street with their instruments" loading="lazy" width="2000" height="1333">
+        </div>
+        <p class="gallery-caption">
+          <span>On location — Kolkata</span>
+          <span>Bass / Drums / Turntables / Vocals / Guitar</span>
+        </p>
+      </div>
+      <div class="gallery-copy reveal">
+        <p class="kicker">Behind the tape</p>
+        <h3>Five musicians, one frequency.</h3>
+        <p>What started as five different record collections turned into one sound — part guitar‑driven rock, part late‑night electronic pulse. On stage or off, the tape keeps rolling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LINEUP ================= -->
+<section class="members section-pad" id="lineup">
+  <div class="wrap">
+    <p class="kicker">The lineup</p>
+    <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem); color:var(--oxblood);">Five elements, one band.</h2>
+    <ul class="member-roles reveal">
+      <li><span class="num">01</span><div class="role">Bass</div></li>
+      <li><span class="num">02</span><div class="role">Drums</div></li>
+      <li><span class="num">03</span><div class="role">Vocals &amp; Turntables</div></li>
+      <li><span class="num">04</span><div class="role">Vocals</div></li>
+      <li><span class="num">05</span><div class="role">Lead Guitar</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= CONNECT / SOCIAL ================= -->
+<section class="connect section-pad" id="connect">
+  <div class="wrap">
+    <p class="kicker" style="justify-content:center; color:var(--paper-dim);">Stay in the loop</p>
+    <h2>Press play. Follow along.</h2>
+    <p>New music, tour dates, and behind‑the‑scenes tape straight from the band.</p>
+    <div class="social-row">
+      <a class="social-link" href="https://youtube.com/@analog.cassettes?si=__42ETu4g8fd5bsi" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.2-.4-4.7c-.24-.86-.93-1.55-1.8-1.79C18.3 5.1 12 5.1 12 5.1s-6.3 0-7.8.4c-.86.24-1.55.93-1.79 1.8C2 8.8 2 12 2 12s0 3.2.4 4.7c.24.86.93 1.55 1.8 1.79 1.5.41 7.8.41 7.8.41s6.3 0 7.8-.4c.86-.24 1.55-.93 1.79-1.8.41-1.5.41-4.7.41-4.7zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+        <span>YouTube</span>
+      </a>
+      <a class="social-link" href="https://www.instagram.com/analog.cassettes" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.21.6 1.76 1.15.5.5.9 1.1 1.15 1.76.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.76 4.9 4.9 0 0 1-1.76 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.76-1.15 4.9 4.9 0 0 1-1.15-1.76c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.21 1.15-1.76.5-.5 1.1-.9 1.76-1.15.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 1.8c-2.67 0-2.99.01-4.04.06-.87.04-1.34.18-1.65.3-.42.16-.71.35-1.02.66-.31.31-.5.6-.66 1.02-.12.31-.26.78-.3 1.65C4.28 8.74 4.27 9.06 4.27 12s.01 3.26.06 4.31c.04.87.18 1.34.3 1.65.16.42.35.71.66 1.02.31.31.6.5 1.02.66.31.12.78.26 1.65.3 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.87-.04 1.34-.18 1.65-.3.42-.16.71-.35 1.02-.66.31-.31.5-.6.66-1.02.12-.31.26-.78.3-1.65.05-1.05.06-1.37.06-4.31s-.01-3.26-.06-4.31c-.04-.87-.18-1.34-.3-1.65a2.74 2.74 0 0 0-.66-1.02 2.74 2.74 0 0 0-1.02-.66c-.31-.12-.78-.26-1.65-.3-1.05-.05-1.37-.06-4.04-.06zm0 4.6a5.6 5.6 0 1 1 0 11.2 5.6 5.6 0 0 1 0-11.2zm0 1.8a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6zm5.85-2a1.31 1.31 0 1 1-2.62 0 1.31 1.31 0 0 1 2.62 0z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a class="social-link" href="https://www.facebook.com/analogcassettes?ref=1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.4h2.83l.42-3.3h-3.25V8.2c0-.95.27-1.6 1.62-1.6h1.73V3.63C16.53 3.6 15.51 3.5 14.32 3.5c-2.48 0-4.18 1.51-4.18 4.29v2.51H7.3v3.3h2.84V22h3.36z"/></svg>
+        <span>Facebook</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap footer-inner">
+    <a href="#top" class="footer-brand">
+      <img src="assets/logo.jpg" alt="Analog Cassettes logo">
+      <span>Analog Cassettes</span>
+    </a>
+    <p class="fine">© <span id="year"></span> Analog Cassettes · Kolkata, India</p>
+  </div>
+</footer>
+
+<!-- ================= TAPE COUNTER (signature scroll widget) ================= -->
+<div class="tape-counter" id="tapeCounter">
+  <div class="reels"><div class="reel"></div><div class="reel"></div></div>
+  <div class="digits"><small>Tape Position</small><span id="tapeDigits">00:00</span></div>
+</div>
+
+<script src="js/script.js"></script>
 </body>
 </html>
